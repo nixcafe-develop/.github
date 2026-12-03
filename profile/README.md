@@ -1,9 +1,12 @@
-# nixcafe / develop
+# nixcafe-develop
 
-This organization contains the template source repositories used by [nixcafe/develop-templates](https://github.com/nixcafe/develop-templates).
+Backing template repositories for [nixcafe/develop-templates](https://github.com/nixcafe/develop-templates).
 
-These repositories are template sources. For documentation, issues, and contributions, use the main organization:
+You normally do not need to clone these directly. List and initialize templates from the entry flake instead:
 
-## [github.com/nixcafe](https://github.com/nixcafe)
+```bash
+nix flake show github:nixcafe/develop-templates
+nix flake init -t github:nixcafe/develop-templates#<name>
+```
 
-Documentation: [templates.nixcafe.org](https://templates.nixcafe.org)
+See [nixcafe/develop-templates](https://github.com/nixcafe/develop-templates) or [templates.nixcafe.org](https://templates.nixcafe.org) for the current list and usage. Open issues and pull requests in the corresponding template repository or in [nixcafe/develop-templates](https://github.com/nixcafe/develop-templates).
